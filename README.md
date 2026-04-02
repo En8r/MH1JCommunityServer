@@ -4,7 +4,7 @@ Unless stated, all information can be used for any of the 3 games. <br>
 Instructions for both emulators and real hardware is included.<br> <br>
 ## English patching
 All servers require the use of the Japanese versions of the games. <br>
-1. Aquire an ISO for the Japanese version of the game. (vimm)
+1. Aquire an ISO for the Japanese version of the game through legal means.
 2. Download the English patch for your game.
     * [MH1](https://mholdschool.com/viewtopic.php?t=122)
     * [MHG](https://mholdschool.com/viewtopic.php?p=2533#p2533)
