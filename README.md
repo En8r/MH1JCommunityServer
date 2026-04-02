@@ -64,6 +64,7 @@ Entering the Network Settings menu
 4. If prompted, create a NET file.
 
 ### Monster Hunter Dos
+NOTE: Limited when playing on disc, often disconnects when playing with a full party.
 1. On the Game Menu screen, select "Network Options," the second from the bottom.
 2. On the Network Options screen, select "Add/Edit Connection Setting," above the green "Reset to Defaults" option.
 3. You will be met with a disclaimer. Select "yes," the leftmost option.
